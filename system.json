@@ -1,0 +1,10 @@
+{
+  "system": "backend-apis",
+  "role": "module",
+  "related": [
+    "api-documenter",
+    "api-tester",
+    "api-profiler",
+    "api-diff"
+  ]
+}
